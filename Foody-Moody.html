@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Foody-Moody - Order Your Favorite Food</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>🍕 Foody-Moody 🍕 Your Favorite Food, Delivered!</header>
+
+    <nav aria-label="Main navigation">
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-menu"
+        aria-label="Open navigation menu"
+      >
+        <span class="nav-toggle-icon" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+        <span class="nav-toggle-label">Menu</span>
+      </button>
+      <div class="nav-links" id="primary-menu">
+        <a href="#breakfast">Breakfast Specials</a>
+        <a href="#streetfood">Street Food Fiesta</a>
+        <a href="#desserts">Dessert Paradise</a>
+        <a href="#healthy">Healthy Eats</a>
+        <a href="#contact">Contact Us</a>
+        <button type="button" class="cart-toggle" aria-haspopup="dialog">
+          🛒 Cart <span class="cart-count" aria-live="polite">0</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Breakfast -->
+    <section id="breakfast">
+      <h2>🥞 Breakfast Specials</h2>
+      <div class="food-grid">
+        <div class="food-item">
+          <img src="assets/images/pancake.webp" alt="Stack of fluffy pancakes topped with blueberries" />
+          <h3>Fluffy Pancakes</h3>
+          <p>Served with maple syrup and fruits.</p>
+          <button type="button" class="btn">Add to Cart</button>
+        </div>
+        <div class="food-item">
+          <img src="assets/images/cheese omelette.jpg" alt="Golden cheese omelette served with vegetables" />
+          <h3>Cheese Omelette</h3>
+          <p>
+            Golden, fluffy, and<br />
+            cheesy.
+          </p>
+          <button type="button" class="btn">Add to Cart</button>
+        </div>
+        <div class="food-item">
+          <img src="assets/images/smoothie.jpg" alt="Berry smoothie bowl topped with fresh fruit" />
+          <h3>Berry Smoothie Bowl</h3>
+          <p>Healthy, refreshing start to your day.</p>
+          <button type="button" class="btn">Add to Cart</button>
+        </div>
+        <div class="food-item">
+          <img src="assets/images/avacado.jpg" alt="Toasted bread topped with smashed avocado and tomatoes" />
+          <h3>Avocado Toast</h3>
+          <p>Toasted bread with smashed avocado.</p>
+          <button type="button" class="btn">Add to Cart</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Street Food -->
+    <section id="streetfood">
+      <h2>🌯 Street Food Fiesta</h2>
+      <div class="food-grid">
+        <div class="food-item">
+          <img src="assets/images/Spicy Chicken Tacos.jpg" alt="Spicy chicken tacos topped with salsa" />
+          <h3>Spicy Chicken Tacos</h3>
+          <p>Loaded with salsa and <br />lime.</p>
+          <button type="button" class="btn">Add to Cart</button>
+        </div>
+        <div class="food-item">
+          <img src="assets/images/pani puri.jpg" alt="Crispy pani puri filled with tangy water" />
+          <h3>Pani Puri</h3>
+          <p>Tangy, spicy Indian <br />favorite.</p>
+          <button type="button" class="btn">Add to Cart</button>
+        </div>
+        <div class="food-item">
+          <img src="assets/images/cheese burger.jpg" alt="Cheeseburger with a juicy patty and melted cheese" />
+          <h3>Cheese Burger</h3>
+          <p>Juicy patty with melted cheese.</p>
+          <button type="button" class="btn">Add to Cart</button>
+        </div>
+        <div class="food-item">
+          <img src="assets/images/pizza.jpg" alt="Mini pizza slice with herbs and toppings" />
+          <h3>Mini Pizza Slice</h3>
+          <p>Cheesy slice with herbs & toppings.</p>
+          <button type="button" class="btn">Add to Cart</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Desserts -->
+    <section id="desserts">
+      <h2>🍰 Dessert Paradise</h2>
+      <div class="food-grid">
+        <div class="food-item">
+          <img src="assets/images/rainbow.jpg" alt="Colorful rainbow cupcakes with frosting" />
+          <h3>Rainbow Cupcakes</h3>
+          <p>Soft, colorful & <br />frosted.</p>
+          <button type="button" class="btn">Add to Cart</button>
+        </div>
+        <div class="food-item">
+          <img src="assets/images/cheese cake.jpg" alt="Strawberry cheesecake with a creamy filling" />
+          <h3>Strawberry Cheesecake</h3>
+          <p>Rich & creamy <br />indulgence.</p>
+          <button type="button" class="btn">Add to Cart</button>
+        </div>
+        <div class="food-item">
+          <img src="assets/images/mousse.jpg" alt="Silky chocolate mousse" />
+          <h3>Chocolate Mousse</h3>
+          <p>Silky-smooth chocolate heaven.</p>
+          <button type="button" class="btn">Add to Cart</button>
+        </div>
+        <div class="food-item">
+          <img src="assets/images/brownie.jpg" alt="Rich chocolate brownie" />
+          <h3>Chocolate Brownie</h3>
+          <p>Rich and gooey <br />delight.</p>
+          <button type="button" class="btn">Add to Cart</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Healthy -->
+    <section id="healthy">
+      <h2>🥗 Healthy Eats</h2>
+      <div class="food-grid">
+        <div class="food-item">
+          <img src="assets/images/vrg.jpg" alt="Fresh veggie bowl with greens and grains" />
+          <h3>Fresh Veggie Bowl</h3>
+          <p>Mix of greens & grains.</p>
+          <button type="button" class="btn">Add to Cart</button>
+        </div>
+        <div class="food-item">
+          <img src="assets/images/grilled chicken.jpg" alt="Grilled chicken served as a protein-rich meal" />
+          <h3>Grilled Chicken</h3>
+          <p>Protein-packed & tasty.</p>
+          <button type="button" class="btn">Add to Cart</button>
+        </div>
+        <div class="food-item">
+          <img src="assets/images/green snoothie.jpg" alt="Green detox smoothie" />
+          <h3>Green Detox Smoothie</h3>
+          <p>Boost your energy.</p>
+          <button type="button" class="btn">Add to Cart</button>
+        </div>
+        <div class="food-item">
+          <img src="assets/images/fruit.jpg" alt="Bowl of fresh seasonal fruit" />
+          <h3>Fresh Fruit Bowl</h3>
+          <p>Seasonal and colorful.</p>
+          <button type="button" class="btn">Add to Cart</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>📞 Contact Us</h2>
+      <p>We’d love to hear from you! Reach out or follow us on GitHub:</p>
+      <a
+        href="https://github.com/StillFixing"
+        target="_blank"
+        class="insta-link"
+        >💖 Follow in GitHub</a
+      >
+    </section>
+
+    <dialog class="cart-dialog" aria-labelledby="cart-title">
+      <div class="cart-header">
+        <h2 id="cart-title">Your Cart</h2>
+        <button type="button" class="cart-close" aria-label="Close cart">×</button>
+      </div>
+      <p class="cart-empty">Your cart is empty. Add something delicious!</p>
+      <ul class="cart-items"></ul>
+      <p class="cart-total">Total items: <span>0</span></p>
+      <div class="cart-actions">
+        <button type="button" class="cart-clear">Clear Cart</button>
+        <button type="button" class="cart-continue">Continue Shopping</button>
+        <button type="button" class="cart-place-order">Place Order</button>
+      </div>
+    </dialog>
+
+    <p class="order-status" role="status" aria-live="polite"></p>
+
+    <footer>
+      © 2025 Foody-Moody by Ajoy | All Rights Reserved | Made with ❤️ for Food
+      Lovers
+    </footer>
+
+    <script>
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.style.opacity = "1";
+              entry.target.style.transform = "translateY(0)";
+            }
+          });
+        },
+        { threshold: 0.15 }
+      );
+
+      document
+        .querySelectorAll(".food-item")
+        .forEach((item) => observer.observe(item));
+
+      const nav = document.querySelector("nav");
+      const navToggle = document.querySelector(".nav-toggle");
+
+      function setMenuOpen(isOpen) {
+        nav.classList.toggle("menu-open", isOpen);
+        navToggle.setAttribute("aria-expanded", String(isOpen));
+        navToggle.setAttribute(
+          "aria-label",
+          isOpen ? "Close navigation menu" : "Open navigation menu"
+        );
+      }
+
+      navToggle.addEventListener("click", () => {
+        setMenuOpen(navToggle.getAttribute("aria-expanded") !== "true");
+      });
+
+      nav.querySelectorAll(".nav-links a").forEach((link) => {
+        link.addEventListener("click", (event) => {
+          if (navToggle.getAttribute("aria-expanded") === "true") {
+            event.preventDefault();
+            setMenuOpen(false);
+            window.setTimeout(() => {
+              window.location.hash = link.hash;
+            }, 350);
+          }
+        });
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") setMenuOpen(false);
+      });
+
+      const cart = new Map();
+      const cartDialog = document.querySelector(".cart-dialog");
+      const cartItems = document.querySelector(".cart-items");
+      const cartCount = document.querySelector(".cart-count");
+      const cartTotal = document.querySelector(".cart-total span");
+      const cartEmpty = document.querySelector(".cart-empty");
+      const cartStatus = document.querySelector(".order-status");
+      const placeOrderButton = document.querySelector(".cart-place-order");
+
+      function renderCart() {
+        cartItems.replaceChildren();
+        let total = 0;
+
+        cart.forEach((quantity, name) => {
+          total += quantity;
+          const item = document.createElement("li");
+          item.className = "cart-item";
+
+          const itemName = document.createElement("span");
+          itemName.className = "cart-item-name";
+          itemName.textContent = name;
+
+          const controls = document.createElement("div");
+          controls.className = "cart-item-controls";
+
+          const decrease = document.createElement("button");
+          decrease.type = "button";
+          decrease.textContent = "−";
+          decrease.setAttribute("aria-label", `Remove one ${name}`);
+          decrease.dataset.action = "decrease";
+          decrease.dataset.name = name;
+
+          const itemQuantity = document.createElement("span");
+          itemQuantity.textContent = quantity;
+          itemQuantity.setAttribute("aria-label", "Quantity");
+
+          const increase = document.createElement("button");
+          increase.type = "button";
+          increase.textContent = "+";
+          increase.setAttribute("aria-label", `Add one ${name}`);
+          increase.dataset.action = "increase";
+          increase.dataset.name = name;
+
+          const remove = document.createElement("button");
+          remove.type = "button";
+          remove.className = "cart-remove";
+          remove.textContent = "Remove";
+          remove.dataset.action = "remove";
+          remove.dataset.name = name;
+
+          controls.append(decrease, itemQuantity, increase, remove);
+          item.append(itemName, controls);
+          cartItems.append(item);
+        });
+
+        cartCount.textContent = total;
+        cartTotal.textContent = total;
+        cartEmpty.hidden = cart.size > 0;
+        placeOrderButton.disabled = cart.size === 0;
+      }
+
+      document.querySelector(".cart-toggle").addEventListener("click", () => {
+        cartDialog.showModal();
+      });
+
+      document.querySelector(".cart-close").addEventListener("click", () => {
+        cartDialog.close();
+      });
+
+      document.querySelector(".cart-continue").addEventListener("click", () => {
+        cartDialog.close();
+      });
+
+      document.querySelector(".cart-clear").addEventListener("click", () => {
+        cart.clear();
+        renderCart();
+        cartStatus.textContent = "Your cart has been cleared.";
+      });
+
+      placeOrderButton.addEventListener("click", () => {
+        if (cart.size === 0) return;
+
+        cart.clear();
+        renderCart();
+        cartDialog.close();
+        cartStatus.textContent = "Your order is on the way!";
+      });
+
+      document.querySelectorAll(".food-item .btn").forEach((button) => {
+        button.addEventListener("click", () => {
+          const name = button.closest(".food-item").querySelector("h3").textContent;
+          cart.set(name, (cart.get(name) || 0) + 1);
+          renderCart();
+          cartStatus.textContent = `${name} added to your cart.`;
+        });
+      });
+
+      cartItems.addEventListener("click", (event) => {
+        const button = event.target.closest("button[data-action]");
+        if (!button) return;
+
+        const { action, name } = button.dataset;
+        const quantity = cart.get(name);
+        if (action === "remove" || (action === "decrease" && quantity === 1)) {
+          cart.delete(name);
+        } else if (action === "decrease") {
+          cart.set(name, quantity - 1);
+        } else if (action === "increase") {
+          cart.set(name, quantity + 1);
+        }
+        renderCart();
+      });
+    </script>
+  </body>
+</html>
